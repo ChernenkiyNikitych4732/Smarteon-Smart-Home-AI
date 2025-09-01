@@ -11,5 +11,4 @@ public class ContextReferenceDto {
     private String segmentContent;
     private String sourceUrl;
     private float relevanceScore;
-
 }

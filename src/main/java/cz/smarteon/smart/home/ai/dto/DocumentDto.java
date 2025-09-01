@@ -22,5 +22,4 @@ public class DocumentDto {
     private LocalDateTime uploadedAt;
     private LocalDateTime processedAt;
     private ProcessingStatus status;
-
 }

@@ -13,5 +13,4 @@ public class QueryResponseDto {
     private List<ContextReferenceDto> contextReferences;
     private String sessionId;
     private String responseId;
-
 }

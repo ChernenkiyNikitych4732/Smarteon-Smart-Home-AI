@@ -11,5 +11,4 @@ public class DocumentSegmentDto {
     private String content;
     private int segmentOrder;
     private String metadata;
-
 }

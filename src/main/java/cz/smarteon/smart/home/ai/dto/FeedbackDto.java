@@ -15,5 +15,4 @@ public class FeedbackDto {
     private String improvementSuggestions;
     private LocalDateTime submittedAt;
     private String sessionId;
-
 }

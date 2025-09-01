@@ -10,5 +10,4 @@ public class QueryRequestDto {
     private String question;
     private String context;
     private String sessionId;
-
 }
