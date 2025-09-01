@@ -10,7 +10,7 @@ public class QueryRequest {
     @JsonProperty("kontext")
     private String context;
 
-    @JsonProperty("idRelace")
+    @JsonProperty("realizace")
     private String sessionId;
 
     public String getQuestion() {
